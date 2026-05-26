@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!--
+    Página 2: Audiovisual — Clara Fernández Villegas
+    Laboratorio Digital 2026 · Comisión 2 · Prof. Pagola
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Clara Fernández Villegas">
+
+    <title>Audiovisual · Clara Fernández Villegas</title>
+
+    <!-- ★ Misma hoja de estilos EXTERNA que index.html (requisito 2) -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Licencia CC BY 4.0 embebida (requisito 8) -->
+    <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+</head>
+
+<body>
+
+    <!-- ══════════════════════════════════════════════════════
+         ENCABEZADO
+         ══════════════════════════════════════════════════════ -->
+    <header class="site-header">
+        <p class="header-subtitle">Portfolio · Audiovisual</p>
+
+        <!-- h1: título principal de esta página (requisito 2) -->
+        <h1>Mis referencias audiovisuales</h1>
+
+        <p class="header-desc">
+            Música, motion y todo lo que me inspira visualmente
+        </p>
+    </header>
+
+    <!-- ══════════════════════════════════════════════════════
+         NAVEGACIÓN — enlace de vuelta a index.html (requisito 10)
+         ══════════════════════════════════════════════════════ -->
+    <nav class="site-nav" aria-label="Navegación del sitio">
+        <!-- a: enlace interno de vuelta a página 1 (requisito 10) -->
+        <a href="index.html">← Inicio</a>
+        <a href="media.html" class="active">🎵 Audiovisual</a>
+    </nav>
+
+    <!-- ══════════════════════════════════════════════════════
+         CONTENIDO PRINCIPAL
+         ══════════════════════════════════════════════════════ -->
+    <main>
+
+        <!-- ── SECCIÓN: Video embebido (requisito 9) ─────── -->
+        <h2>Video destacado</h2>
+
+        <p>
+            Elegí este video porque combina música, paleta de color y estética visual de una manera
+            que me conecta directamente con lo que busco expresar en mi propio trabajo creativo.
+        </p>
+
+        <!--
+            VIDEO EMBEBIDO DE YOUTUBE (requisito 9)
+            URL original: https://youtu.be/78wrful9cVU?si=oj9R65Pa6_Ghdb6u
+            ID del video: 78wrful9cVU
+
+            El iframe de YouTube usa:
+            · allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              → permisos mínimos necesarios para que el reproductor funcione correctamente
+            · allowfullscreen → permite pantalla completa
+            · title → obligatorio para accesibilidad (lectores de pantalla)
+            · loading="lazy" → carga diferida para mejorar el rendimiento
+
+            El div.video-wrapper con padding-bottom: 56.25% mantiene la
+            proporción 16:9 del video de forma responsive en cualquier pantalla.
+        -->
+        <div class="video-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/78wrful9cVU"
+                title="Video musical seleccionado por Clara Fernández Villegas"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+            ></iframe>
+        </div>
+
+        <!-- Atribución del video (requisito 7 y 9) -->
+        <p class="video-atribucion">
+            Video embebido desde
+            <a href="https://youtu.be/78wrful9cVU" target="_blank" rel="noopener noreferrer">YouTube</a>.
+            Todos los derechos del contenido audiovisual pertenecen a sus respectivos autores.
+            Uso con fines educativos y no comerciales.
+        </p>
+
+        <!-- ── SECCIÓN: Por qué este video ───────────────── -->
+
+        <!-- h2: subtítulo de sección (requisito 2) -->
+        <h2>¿Por qué este video?</h2>
+
+        <!-- p: párrafo descriptivo (requisito 2) -->
+        <p>
+            La música y la imagen siempre fueron para mí dos caras de la misma moneda.
+            Este video representa algo de esa mezcla que busco: <strong>color, movimiento y emoción</strong>
+            como lenguaje único.
+        </p>
+
+        <p>
+            Como diseñadora y maquilladora, trabajo constantemente con la idea de que
+            una composición visual —ya sea una pieza gráfica o un rostro— puede contar
+            una historia sin palabras. Este tipo de referencias audiovisuales alimentan
+            esa manera de ver y pensar el diseño.
+        </p>
+
+        <!-- ── SECCIÓN: Más sobre mí ──────────────────────── -->
+        <h2>Seguí explorando</h2>
+
+        <p>
+            Si querés conocer más sobre mi trayectoria, referentes e intereses en diseño,
+            visitá mi página de presentación o encontrame en mis redes:
+        </p>
+
+        <!-- a: enlace interno de vuelta (refuerza el requisito 10) -->
+        <ul class="redes-lista">
+            <li>
+                <a href="index.html">← Volver al inicio</a>
+            </li>
+            <li>
+                <a href="https://www.behance.net/clarafernndez1" target="_blank" rel="noopener noreferrer">
+                    Behance ↗
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/clarifernandezmakeup/" target="_blank" rel="noopener noreferrer">
+                    Instagram ↗
+                </a>
+            </li>
+        </ul>
+
+        <!-- ── LICENCIA (requisito 8, repetida en página 2) ─ -->
+        <div class="licencia">
+            <img
+                src="https://licensebuttons.net/l/by/4.0/88x31.png"
+                alt="Licencia Creative Commons Atribución 4.0 Internacional"
+            >
+            <p>
+                Esta obra de <strong>Clara Fernández Villegas</strong> está bajo una
+                <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">
+                    Licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
+                </a>.
+                El contenido audiovisual embebido pertenece a sus respectivos autores y
+                se utiliza con fines educativos.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- ══════════════════════════════════════════════════════
+         FOOTER
+         ══════════════════════════════════════════════════════ -->
+    <footer>
+        <p>
+            © 2026 Clara Fernández Villegas ·
+            <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+            · Laboratorio Digital · Prof. Pagola · UPC Córdoba
+        </p>
+    </footer>
+
+</body>
+</html>

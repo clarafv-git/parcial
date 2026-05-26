@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<!--
+    Portfolio — Clara Fernández Villegas
+    Licenciatura en Diseño (CCC) · Universidad Provincial de Córdoba
+    Laboratorio Digital 2026 · Comisión 2 · Prof. Pagola
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO básico -->
+    <meta name="description" content="Portfolio de Clara Fernández Villegas, diseñadora gráfica y maquilladora profesional, Córdoba Argentina.">
+    <meta name="author" content="Clara Fernández Villegas">
+
+    <title>Clara Fernández Villegas · Diseño Gráfico</title>
+
+    <!-- ★ Hoja de estilos EXTERNA (requisito 2) -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!--
+        Licencia Creative Commons BY 4.0 embebida en el HTML (requisito 8)
+        La etiqueta <link rel="license"> es la forma semántica estándar
+        de declarar la licencia de una página web en el código HTML.
+    -->
+    <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+</head>
+
+<body>
+
+    <!-- ══════════════════════════════════════════════════════
+         ENCABEZADO
+         ══════════════════════════════════════════════════════ -->
+    <header class="site-header">
+        <!-- El subtítulo va antes para dar contexto al nombre -->
+        <p class="header-subtitle">Portfolio · Diseño Gráfico</p>
+
+        <!-- h1: título principal único de la página (requisito 2) -->
+        <h1>Clara Fernández Villegas</h1>
+
+        <p class="header-desc">
+            Diseñadora gráfica en formación · Maquilladora profesional · Córdoba, Argentina
+        </p>
+    </header>
+
+    <!-- ══════════════════════════════════════════════════════
+         NAVEGACIÓN INTERNA — enlace de ida a media.html (requisito 10)
+         ══════════════════════════════════════════════════════ -->
+    <nav class="site-nav" aria-label="Navegación del sitio">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="media.html">🎵 Audiovisual</a>
+    </nav>
+
+    <!-- ══════════════════════════════════════════════════════
+         CONTENIDO PRINCIPAL
+         ══════════════════════════════════════════════════════ -->
+    <main>
+
+        <!-- ── SECCIÓN: Sobre mí ───────────────────────────── -->
+
+        <!-- h2: subtítulo de sección (requisito 2) -->
+        <h2>Sobre mí</h2>
+
+        <!--
+            TEXTO OPTIMIZADO PARA LECTURA EN PANTALLA (requisito 4)
+            Criterios aplicados según Nielsen:
+            · Lead box al inicio: la idea principal en 2–3 líneas
+            · Párrafos cortos (máx. 3 oraciones)
+            · Ancho de columna limitado a 65ch (~65 caracteres)
+            · Tipografía sin serif para el cuerpo (DM Sans, weight 300)
+            · Sin subrayado en texto corrido
+        -->
+        <div class="lead-box">
+            <p>
+                Soy <strong>Clara Fernández Villegas</strong>, maquilladora profesional y estudiante de la
+                <strong>Licenciatura en Diseño (CCC)</strong> en la Universidad Provincial de Córdoba.
+                Combino dos disciplinas creativas que, para mí, hablan el mismo idioma: la imagen.
+            </p>
+        </div>
+
+        <!-- p: párrafo de texto descriptivo (requisito 2) -->
+        <p>
+            Mi interés en el diseño nació de la mano del maquillaje: ambos trabajan con el color,
+            la forma y la comunicación visual. Hoy estoy formándome para llevar esa sensibilidad
+            al diseño gráfico, la ilustración y las piezas audiovisuales.
+        </p>
+
+        <p>
+            Me apasionan los <strong>colores</strong>, la <strong>ilustración</strong> y los
+            <strong>motion graphics</strong>. Creo que el diseño tiene el poder de transformar
+            una idea en algo que la gente realmente siente.
+        </p>
+
+        <!-- ── IMAGEN (requisito 5 y 7) ───────────────────── -->
+        <div class="img-bloque">
+            <!--
+                Imagen de Wikimedia Commons, alta calidad, libre de derechos.
+                Elegida por su relación temática con ilustración y color.
+            -->
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/280px-PNG_transparency_demonstration_1.png"
+                alt="Ilustración de esferas con transparencia, ejemplo de manejo del color y la luz en diseño digital"
+                width="720"
+                height="380"
+                loading="lazy"
+            >
+            <!-- Atribución de la imagen (requisito 7) -->
+            <p class="img-atribucion">
+                Imagen: <em>PNG transparency demonstration</em> ·
+                Fuente:
+                <a href="https://commons.wikimedia.org/wiki/File:PNG_transparency_demonstration_1.png"
+                   target="_blank" rel="noopener">Wikimedia Commons</a>
+                · Autor: Ed g2s ·
+                <a href="https://creativecommons.org/licenses/by-sa/3.0/"
+                   target="_blank" rel="noopener">CC BY-SA 3.0</a>
+            </p>
+        </div>
+
+        <!-- ── SECCIÓN: Formación ─────────────────────────── -->
+        <h2>Formación</h2>
+
+        <p>
+            Actualmente curso la <strong>Licenciatura en Diseño (Ciclo de Complementación Curricular)</strong>
+            en la Universidad Provincial de Córdoba (UPC), con orientación en Gráfica.
+        </p>
+
+        <p>
+            A esto sumo mi trayectoria como <strong>maquilladora profesional</strong>, disciplina en la que
+            trabajo hace años y que me entrenó en el uso del color, la composición facial y la
+            comunicación a través de la imagen.
+        </p>
+
+        <!-- ── SECCIÓN: Intereses ─────────────────────────── -->
+        <h2>Intereses y áreas de trabajo</h2>
+
+        <p>
+            Mis áreas de mayor interés dentro del diseño son la
+            <strong>ilustración</strong>, el <strong>diseño de identidad visual</strong> y los
+            <strong>motion graphics</strong>. También exploro la intersección entre maquillaje artístico
+            y diseño gráfico como lenguajes visuales complementarios.
+        </p>
+
+        <!-- ── SECCIÓN: Referentes ────────────────────────── -->
+        <h2>Referentes argentinos</h2>
+
+        <p>
+            Estos son algunos diseñadores e ilustradores locales cuyo trabajo me inspira:
+        </p>
+
+        <!--
+            Tarjetas de referentes con enlace externo (requisito 6 complementario)
+            Los <a> tienen estilos definidos en el CSS externo (estados normal, hover, visited, active)
+        -->
+        <div class="referentes-grid">
+
+            <div class="ref-card">
+                <!-- h3 no exigido por la consigna pero correcto semánticamente dentro de la tarjeta -->
+                <h3>Pablo Bernasconi</h3>
+                <p>
+                    Diseñador gráfico e ilustrador argentino, egresado de la UBA. Su técnica de
+                    collage conceptual lo llevó a publicar en The New York Times, Rolling Stone y
+                    medios de todo el mundo.
+                </p>
+                <!--
+                    a: enlace externo con href a sitio real del referente (requisito 2)
+                    target="_blank" abre en nueva pestaña
+                    rel="noopener noreferrer" es buena práctica de seguridad
+                -->
+                <a href="https://www.pablobernasconi.com.ar/" target="_blank" rel="noopener noreferrer">
+                    Ver portfolio →
+                </a>
+            </div>
+
+            <div class="ref-card">
+                <h3>Isol (Marisol Misenta)</h3>
+                <p>
+                    Ilustradora y escritora porteña con un estilo propio inconfundible: colores planos,
+                    ironía y una línea gráfica que mezcla lo pictórico con el cómic de autor.
+                </p>
+                <a href="https://es.wikipedia.org/wiki/Isol" target="_blank" rel="noopener noreferrer">
+                    Más sobre Isol →
+                </a>
+            </div>
+
+            <div class="ref-card">
+                <h3>Margarita Cubino</h3>
+                <p>
+                    Ilustradora argentina y parte del estudio de motion graphics <em>Dosve</em>.
+                    Referente local en la animación de ilustraciones y el diseño con energía y color.
+                </p>
+                <a href="https://www.domestika.org/es/blog/269-15-ilustradoras-argentinas-que-debes-conocer" target="_blank" rel="noopener noreferrer">
+                    Ver referencia →
+                </a>
+            </div>
+
+        </div>
+
+        <!-- ── SECCIÓN: Redes sociales (requisito 6) ─────── -->
+        <h2>Encontrame en</h2>
+
+        <!--
+            a: enlaces externos a redes sociales y blog (requisito 6)
+            Los estilos de hover, visited y active están en styles.css
+        -->
+        <ul class="redes-lista">
+            <li>
+                <a href="https://www.behance.net/clarafernndez1" target="_blank" rel="noopener noreferrer">
+                    Behance ↗
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/clarifernandezmakeup/" target="_blank" rel="noopener noreferrer">
+                    Instagram ↗
+                </a>
+            </li>
+            <li>
+                <a href="media.html">
+                    🎵 Mi página audiovisual →
+                </a>
+            </li>
+        </ul>
+
+        <!-- ══════════════════════════════════════════════════
+             LICENCIA Creative Commons BY 4.0 (requisito 8)
+             Embebida en el HTML con imagen oficial de CC,
+             texto descriptivo y enlace al texto legal completo.
+             ══════════════════════════════════════════════════ -->
+        <div class="licencia">
+            <!--
+                Imagen oficial del botón de licencia CC BY 4.0
+                Fuente: Creative Commons (uso libre permitido)
+            -->
+            <img
+                src="https://licensebuttons.net/l/by/4.0/88x31.png"
+                alt="Licencia Creative Commons Atribución 4.0 Internacional"
+            >
+            <p>
+                Esta obra de <strong>Clara Fernández Villegas</strong> está bajo una
+                <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">
+                    Licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
+                </a>.<br>
+                Podés compartir y adaptar el material para cualquier propósito, incluso comercial,
+                siempre que <strong>atribuyas la autoría</strong> correctamente y no indiques que
+                el licenciante te respalda.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- ══════════════════════════════════════════════════════
+         FOOTER
+         ══════════════════════════════════════════════════════ -->
+    <footer>
+        <p>
+            © 2026 Clara Fernández Villegas ·
+            <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+            · Laboratorio Digital · Prof. Pagola · UPC Córdoba
+        </p>
+    </footer>
+
+</body>
+</html>
